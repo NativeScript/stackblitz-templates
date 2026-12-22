@@ -6,3 +6,11 @@ ActionBar {
   background-color: #65adf1;
   color: white;
 }
+
+Button {
+  margin: 16 24 0;
+  padding: 12 16;
+  background-color: transparent;
+  android-elevation: 0;
+  android-dynamic-elevation-offset: 0;
+}
